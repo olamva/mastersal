@@ -1,4 +1,4 @@
-# mastersal
+<h1><img src="public/favicon.svg" width="32" alt=""> mastersal</h1>
 
 This site shows the unpaid Vinstraff totals for the `mastersal` group.
 
