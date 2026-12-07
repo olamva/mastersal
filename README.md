@@ -12,7 +12,7 @@ A React and Vite app renders the page. Vercel functions in `api/` hold the serve
 
 ## Configuration
 
-Copy `.env.example` to `.env.local` in each worktree that needs it, and replace each placeholder. `pnpm dev` does not need it.
+Copy `.env.example` to `.env.local`, and replace each placeholder. `pnpm dev` does not need it.
 Set the same variables for Production in Vercel. The Upstash Redis integration in Vercel sets `KV_REST_API_URL` and `KV_REST_API_TOKEN`. Generate `TOKEN_ENCRYPTION_KEY` as 32 random bytes in Base64 format.
 Apply each file in `migrations/` to the Neon database once.
 
