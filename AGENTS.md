@@ -27,6 +27,7 @@ Do not force-push, bypass branch protection, or use `gh pr merge --admin`.
 
 ## Visual review
 
+Build a Nina theme variant together with the kebab variant for each new user-facing page. Follow the stored theme with `useTheme`, as `src/FirstPage.tsx` does. Include both variants in the first screenshots.
 Get explicit user approval for each visual change that is not a minor correction. When you are not sure, get approval.
 Capture before and after screenshots of the running app with `mcp__t3_code__preview_snapshot` and `save: true`. Embed each `screenshotPath`.
 Copy other images to `~/.t3/userdata/attachments` before you embed them.
